@@ -75,7 +75,7 @@ function nextEx(){const P=st.part,e=EX[P][st.ei];const a=e[3].map((q,i)=>st.cur[
  st.ans[P]=st.ans[P]||{};st.ans[P][e[0]]=a;st.sc[P][e[0]]=e[2]==='x'?null:mark(e,a);st.ei++;
  if(st.ei<EX[P].length)return ex();
  if(P==="A"&&sum(st.sc.A)>=59){st.part="B";st.ei=0;st.sc.B={};return ex()}finish()}
-const CFG={url:"PASTE_APPS_SCRIPT_URL_HERE",token:"Acepass2049"};
+const CFG={url:"https://script.google.com/macros/s/AKfycbxSAgf6Y9KVib_0cVrZ_W3tdFiWSQQTqXROd_Opr_tYRMWIM41GDrqcKvHtS3cC17VEjg/exec",token:"Acepass2049"};
 const ready=()=>CFG.url.startsWith("https://");
 function lvA(a){const p=Math.floor(100*a/65);return p<21?null:p<=45?"Young Learners 1":p<=70?"Young Learners 2":"Young Learners 3"}
 async function send(p){try{await fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(p)});return true}catch(e){return false}}
